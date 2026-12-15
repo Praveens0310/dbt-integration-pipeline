@@ -1,0 +1,10 @@
+name: 'dbt_integration_pipeline'
+version: '1.0.0'
+profile: 'dbt_integration_pipeline'
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+models:
+  dbt_integration_pipeline:
+    staging: {+materialized: view}
+    marts: {+materialized: table}

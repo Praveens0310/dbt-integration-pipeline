@@ -1,0 +1,6 @@
+invoice_id,customer_id,amount,status,updated_at
+1,101,1500.00,paid,2026-12-01
+2,102,2300.50,pending,2026-12-02
+3,101,900.00,paid,2026-12-03
+4,103,-50.00,failed,2026-12-03
+5,102,4100.00,paid,2026-12-04

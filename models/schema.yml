@@ -1,0 +1,15 @@
+version: 2
+models:
+  - name: stg_invoices
+    columns:
+      - name: invoice_id
+        tests: [unique, not_null]
+      - name: status
+        tests:
+          - accepted_values: {values: ['paid','pending','failed']}
+  - name: customer_revenue
+    columns:
+      - name: customer_id
+        tests: [unique, not_null]
+      - name: paid_revenue
+        tests: [not_null]
